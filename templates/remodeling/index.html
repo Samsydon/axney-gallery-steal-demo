@@ -3,7 +3,7 @@
 <!-- BENCHMARK STARTER remodeling-v1 (remodeling niche variant, generated
      from Corinne core by tools/benchmark_variants.py; do not hand-edit.
      Delta: benchmarks/niche-benchmarks.json. Core rules unchanged.) -->
-<html data-transparent-animation="v1" data-minimalist-editorial="v3" data-frankie-hero="exact-v1" data-instagram-paper-book="v1" data-tap-pill-glide="v1" data-confetti-form="v1" data-us-vs-them="v1" data-process-draw="v1" data-bento-cards="v1" data-count-up="v1" data-review-shuffle="v1" data-heading-reveal="v1" data-curtain-sections="v2" data-content-sections="v1" data-niche="remodeling" data-progress-pill="neutral-v1" data-open-props="1.7.23" lang="en" data-theme="light" data-palette="brand-custom" data-benchmark="remodeling-v1" data-authority-evidence="v1">
+<html data-transparent-animation="v1" data-minimalist-editorial="v3" data-frankie-hero="exact-v1" data-instagram-paper-book="v1" data-tap-pill-glide="v1" data-confetti-form="v1" data-us-vs-them="v1" data-process-draw="v1" data-bento-cards="v1" data-count-up="v1" data-review-shuffle="v1" data-heading-reveal="v1" data-curtain-sections="v2" data-content-sections="v1" data-niche="remodeling" data-progress-pill="neutral-v1" data-open-props="1.7.23" lang="en" data-theme="light" data-palette="brand-custom" data-benchmark="remodeling-v1" data-authority-evidence="v1" data-ax-core="v2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -579,6 +579,61 @@ html[data-transparent-animation="v1"] .hero .hero-neon-pulse{display:none;
  background:transparent;background-image:none;opacity:0}
 html[data-transparent-animation="v1"] .hero .fx-flow{inset:0;left:0;width:100%;height:100%;
  background:transparent;background-image:none}
+</style>
+<style data-ax-core="v2">
+:root{
+--ax-size-sm:36px;--ax-size-md:40px;--ax-size-lg:44px;
+--ax-r-inner:6px;--ax-r-element:12px;--ax-r-container:18px;--ax-r-page:42px;--ax-r-chat:28px;--ax-r-pill:999px;
+--ax-motion-fast:125ms;--ax-motion-medium:300ms;--ax-motion-slow:700ms;
+--ax-space-1:var(--size-1,.25rem);--ax-space-2:var(--size-2,.5rem);--ax-space-3:var(--size-3,1rem);--ax-space-4:var(--size-4,1.25rem);--ax-space-5:var(--size-5,1.5rem);--ax-space-6:var(--size-6,1.75rem);
+--ax-color-accent:var(--accent,var(--brand,currentColor));--ax-color-brand:var(--brand,var(--accent,currentColor));--ax-color-sub:var(--sub,var(--accent,currentColor));
+--ax-color-surface:var(--surface,#fff);--ax-color-surface-2:var(--surface2,var(--surface,#fff));--ax-color-text:var(--ink,inherit);--ax-color-muted:var(--muted,inherit);--ax-color-border:var(--line,currentColor);
+--ax-font-display:var(--font-display,inherit);--ax-font-body:var(--font-body,inherit);
+--ax-error:#B3261E;--ax-success:#146C2E;--ax-warning:#8A5A00;--ax-focus:var(--ax-color-accent);
+--ax-shadow-overlay:0 18px 48px rgb(0 0 0/.24);--ax-icon-size:20px;--ax-icon-stroke:1.8}
+html[data-theme="dark"]{--ax-error:#FFB4AB;--ax-success:#8FD19A;--ax-warning:#FFD479;--ax-shadow-overlay:0 18px 48px rgb(0 0 0/.55)}
+/* Layout primitives (Astryx Stack/VStack/HStack/Grid/Section/Center) */
+.ax-stack,.ax-vstack{display:flex;flex-direction:column;gap:var(--ax-space-3)}
+.ax-hstack{display:flex;align-items:center;gap:var(--ax-space-2)}
+.ax-grid{display:grid;gap:var(--ax-space-3)}
+.ax-section{position:relative}
+.ax-center{display:grid;place-items:center}
+.ax-visually-hidden,.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* Component state contract (Button/IconButton/Field/inputs/Collapsible) */
+:where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--ax-focus);outline-offset:2px}
+:where(button,input,select,textarea):disabled,[aria-disabled="true"]{opacity:.55;cursor:not-allowed}
+[aria-invalid="true"]{border-color:var(--ax-error);box-shadow:inset 0 0 0 1px var(--ax-error)}
+.ax-field-status{display:none;margin:8px 0 0;font-size:.875rem;line-height:1.35;color:var(--ax-error)}
+.ax-field-status[data-state="error"]{display:block}
+.ax-field-status[data-state="success"]{display:block;color:var(--ax-success)}
+[aria-busy="true"]{cursor:progress}
+button[aria-busy="true"]{position:relative}
+button[aria-busy="true"]::after{content:"";display:inline-block;width:1em;height:1em;margin-left:.5em;vertical-align:-.15em;border:2px solid currentColor;border-top-color:transparent;border-radius:50%;animation:ax-spin var(--ax-motion-slow) linear infinite}
+@keyframes ax-spin{to{transform:rotate(360deg)}}
+.ax-banner{border-radius:var(--ax-r-container);padding:var(--ax-space-3)}
+.ax-banner[data-status="error"]{color:var(--ax-error)}
+.ax-banner[data-status="success"]{color:var(--ax-success)}
+.ax-banner[data-status="warning"]{color:var(--ax-warning)}
+.ax-badge{display:inline-flex;align-items:center;min-height:var(--ax-size-sm);border-radius:var(--ax-r-pill);padding:0 var(--ax-space-3)}
+.ax-empty-state{display:grid;place-items:center;gap:var(--ax-space-2);text-align:center;padding:var(--ax-space-5);color:var(--ax-color-muted)}
+.ax-empty-state[hidden]{display:none}
+svg[data-ax-icon]{flex:none}
+svg[data-ax-icon]:not([width]){width:var(--ax-icon-size);height:var(--ax-icon-size)}
+@media (hover:hover) and (pointer:fine){
+ :where(button,a.btn-cta,a.btn-sub):not(:disabled):hover{filter:brightness(1.04)}
+}
+@media (prefers-reduced-transparency:reduce){
+ .card,.section-pill,.preview-pill,.menu-sheet,header{backdrop-filter:none;-webkit-backdrop-filter:none}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ button[aria-busy="true"]::after{animation-duration:1.4s}
+}
+@media (forced-colors:active){
+ :where(button,a,input,select,textarea,.card,.section-pill,.preview-pill,.menu-sheet,dialog){border:1px solid ButtonText;forced-color-adjust:auto}
+ :where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid Highlight;outline-offset:2px}
+ svg[data-ax-icon]{forced-color-adjust:auto}
+}
 </style>
 </head>
 <body data-cur="1">
@@ -1362,5 +1417,69 @@ window.__igPaperBookState=()=>({
 })();
 </script>
 <!--instagram-paper-book-end-->
+<script type="application/json" data-ax-binding="v2">{"version":"v2","upstream":{"repo":"https://github.com/meta/astryx","pinned_head":"75a63c6edc1757c3f34428c8f86f71e6fb1503fb","pinned_date":"2027-01-02","fork_clone":"Samsydon/astryx@45274c7e9b99eb547509f2b781f4abf9bfb4cfd3 (read-only study)","catalogue":"lead-stack/astryx-catalogue.md","licence":"MIT","upgrade_law":"monthly upstream diff; astryx upgrade --from <old> --apply reviewed before pin moves; Beta drift owned here"},"core":"lead-stack/components/astryx-core-v2.html","core_sha256":"d37e536fe301d0c97034491189a2ee0dd3c126eca66f52c6a4aea043c50eac75","components":[{"astryx":"AppShell","selector":"body","status":"shipped","doc":"packages/core/src/AppShell/AppShell.doc.mjs","states":["default"]},{"astryx":"TopNav","selector":"header","status":"shipped","doc":"packages/core/src/TopNav/TopNav.doc.mjs","states":["default","focus-visible"]},{"astryx":"MobileNav","selector":".menu-sheet","status":"shipped","doc":"packages/core/src/MobileNav/MobileNav.doc.mjs","states":["default","focus-visible"]},{"astryx":"BottomSheet","selector":".menu-sheet","status":"shipped","doc":"packages/core/src/BottomSheet/BottomSheet.doc.mjs","states":["open","escape","focus-trap","focus-return"]},{"astryx":"Overlay","selector":".menu-sheet","status":"shipped","doc":"packages/core/src/Overlay/Overlay.doc.mjs","states":["default"]},{"astryx":"Dialog","selector":"dialog","status":"shipped","doc":"packages/core/src/Dialog/Dialog.doc.mjs","states":["open","escape","focus-visible"]},{"astryx":"Button","selector":".btn-cta","status":"shipped","doc":"packages/core/src/Button/Button.doc.mjs","states":["hover","focus-visible","active","disabled","loading"]},{"astryx":"IconButton","selector":"header button","status":"shipped","doc":"packages/core/src/IconButton/IconButton.doc.mjs","states":["hover","focus-visible","disabled"]},{"astryx":"Icon","selector":"svg","status":"shipped","doc":"packages/core/src/Icon/Icon.doc.mjs","states":["decorative-hidden","labelled","forced-colors"]},{"astryx":"Section","selector":"section","status":"shipped","doc":"packages/core/src/Section/Section.doc.mjs","states":["default"]},{"astryx":"Stack","selector":".slide-body","status":"shipped","doc":"packages/core/src/Stack/Stack.doc.mjs","states":["default"]},{"astryx":"Grid","selector":".grid","status":"shipped","doc":"packages/core/src/Grid/Grid.doc.mjs","states":["default"]},{"astryx":"Card","selector":".card","status":"shipped","doc":"packages/core/src/Card/Card.doc.mjs","states":["default","forced-colors","reduced-transparency"]},{"astryx":"ClickableCard","selector":".media-card","status":"shipped","doc":"packages/core/src/ClickableCard/ClickableCard.doc.mjs","states":["hover","focus-visible"]},{"astryx":"Badge","selector":".section-pill","status":"shipped","doc":"packages/core/src/Badge/Badge.doc.mjs","states":["default","forced-colors"]},{"astryx":"Banner","selector":".note","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/Banner/Banner.doc.mjs","states":["info","success","warning","error"]},{"astryx":"Field","selector":"form label","status":"shipped","doc":"packages/core/src/Field/Field.doc.mjs","states":["default","error"]},{"astryx":"TextInput","selector":"input[type='tel']","status":"shipped","doc":"packages/core/src/TextInput/TextInput.doc.mjs","states":["focus-visible","disabled","error"]},{"astryx":"TextArea","selector":"textarea","status":"shipped","doc":"packages/core/src/TextArea/TextArea.doc.mjs","states":["focus-visible","disabled","error"]},{"astryx":"Selector","selector":"select","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/Selector/Selector.doc.mjs","states":["focus-visible","disabled","error"]},{"astryx":"DateInput","selector":"input[type='date']","status":"shipped","doc":"packages/core/src/DateInput/DateInput.doc.mjs","states":["focus-visible","error"]},{"astryx":"CheckboxInput","selector":"input[type='checkbox']","status":"shipped","doc":"packages/core/src/CheckboxInput/CheckboxInput.doc.mjs","states":["focus-visible","disabled"]},{"astryx":"FieldStatus","selector":".ax-field-status","status":"shipped","doc":"packages/core/src/FieldStatus/FieldStatus.doc.mjs","states":["error","success"]},{"astryx":"EmptyState","selector":".ax-empty-state","status":"shipped","doc":"packages/core/src/EmptyState/EmptyState.doc.mjs","states":["empty"]},{"astryx":"VisuallyHidden","selector":".ax-visually-hidden","status":"shipped","doc":"packages/core/src/VisuallyHidden/VisuallyHidden.doc.mjs","states":["default"]},{"astryx":"Stepper","selector":".proc-step","status":"shipped","doc":"packages/core/src/Stepper/Stepper.doc.mjs","states":["default"]},{"astryx":"Collapsible","selector":"details","status":"shipped","doc":"packages/core/src/Collapsible/Collapsible.doc.mjs","states":["expanded","collapsed","focus-visible"]},{"astryx":"ProgressBar","selector":".section-pill","status":"shipped","doc":"packages/core/src/ProgressBar/ProgressBar.doc.mjs","states":["default"]},{"astryx":"Pagination","selector":".section-pill","status":"shipped","doc":"packages/core/src/Pagination/Pagination.doc.mjs","states":["default","focus-visible"]},{"astryx":"StatusDot","selector":".pill-dot","status":"shipped","doc":"packages/core/src/StatusDot/StatusDot.doc.mjs","states":["default"]},{"astryx":"Heading","selector":"h1","status":"shipped","doc":"packages/core/src/Heading/Heading.doc.mjs","states":["default"]},{"astryx":"Text","selector":"p","status":"shipped","doc":"packages/core/src/Text/Text.doc.mjs","states":["default"]},{"astryx":"Link","selector":"a[href]","status":"shipped","doc":"packages/core/src/Link/Link.doc.mjs","states":["hover","focus-visible"]},{"astryx":"List","selector":"ul","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/List/List.doc.mjs","states":["default"]},{"astryx":"MetadataList","selector":"footer","status":"shipped","doc":"packages/core/src/MetadataList/MetadataList.doc.mjs","states":["default"]},{"astryx":"Divider","selector":"footer","status":"shipped","doc":"packages/core/src/Divider/Divider.doc.mjs","states":["default"]},{"astryx":"AspectRatio","selector":".hero-media","status":"shipped","doc":"packages/core/src/AspectRatio/AspectRatio.doc.mjs","states":["default"]},{"astryx":"Thumbnail","selector":"img","status":"shipped","doc":"packages/core/src/Thumbnail/Thumbnail.doc.mjs","states":["default"]},{"astryx":"Blockquote","selector":".review","status":"shipped","doc":"packages/core/src/Blockquote/Blockquote.doc.mjs","states":["default"]},{"astryx":"Citation","selector":".cite","status":"shipped","doc":"packages/core/src/Citation/Citation.doc.mjs","states":["default"]},{"astryx":"ToggleButton","selector":"#themeBtn","status":"shipped","doc":"packages/core/src/ToggleButton/ToggleButton.doc.mjs","states":["pressed","focus-visible"]},{"astryx":"SegmentedControl","selector":".chips","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/SegmentedControl/SegmentedControl.doc.mjs","states":["selected","focus-visible","disabled"]},{"astryx":"TabList","selector":".tabs","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/TabList/TabList.doc.mjs","states":["selected","focus-visible"]},{"astryx":"Spinner","selector":"button","status":"shipped","doc":"packages/core/src/Spinner/Spinner.doc.mjs","states":["loading","reduced-motion"]},{"astryx":"Toast","selector":"dialog","status":"shipped","doc":"packages/core/src/Toast/Toast.doc.mjs","states":["info","success"]},{"astryx":"HStack","selector":".ax-hstack","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/HStack/HStack.doc.mjs","states":["available-in-core"]},{"astryx":"Center","selector":".ax-center","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/Center/Center.doc.mjs","states":["available-in-core"]},{"astryx":"SelectableCardGroup","selector":".chips","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/SelectableCardGroup/SelectableCardGroup.doc.mjs","states":["selected","focus-visible"]},{"astryx":"CodeDiff","selector":"","status":"not-placed","reason":"out: no code diffs on client sites","doc":"packages/core/src/CodeDiff/CodeDiff.doc.mjs","states":["out: no code diffs on client sites"]},{"astryx":"CommentPin","selector":"","status":"not-placed","reason":"out: lab component, no comments on client preview","doc":"packages/core/src/CommentPin/CommentPin.doc.mjs","states":["out: lab component, no comments on client preview"]},{"astryx":"ListInput","selector":"","status":"not-placed","reason":"out: ranked-tags capture covers list entry (P0-68)","doc":"packages/core/src/ListInput/ListInput.doc.mjs","states":["out: ranked-tags capture covers list entry (P0-68)"]},{"astryx":"TransferList","selector":"","status":"not-placed","reason":"out: no dual-list transfer on client sites","doc":"packages/core/src/TransferList/TransferList.doc.mjs","states":["out: no dual-list transfer on client sites"]},{"astryx":"Carousel","selector":"","status":"not-placed","reason":"out: R227 gallery is scroll strip, never carousel","doc":"packages/core/src/Carousel/Carousel.doc.mjs","states":["out: R227 gallery is scroll strip, never carousel"]},{"astryx":"Chat","selector":"","status":"not-placed","reason":"out: chatbot is paid add-on, never unpaid preview","doc":"packages/core/src/Chat/Chat.doc.mjs","states":["out: chatbot is paid add-on, never unpaid preview"]}]}</script>
+<div class="ax-visually-hidden" data-ax-visually-hidden aria-hidden="true"></div>
+<div class="ax-empty-state" data-ax-empty-state hidden aria-hidden="true"></div>
+<p class="ax-field-status" data-ax-field-status hidden aria-hidden="true"></p>
+<script data-ax-core="v2">
+(()=>{const manifestEl=document.querySelector('script[data-ax-binding="v2"]');
+let manifest={components:[]};try{manifest=JSON.parse(manifestEl?.textContent||'{}')}catch(e){}
+const registry={};(manifest.components||[]).forEach(c=>{registry[c.astryx]=c});
+window.axComponent={version:'v2',registry,get:n=>registry[n]||null,
+ states:['default','hover','focus-visible','active','disabled','loading','error','empty','forced-colors','reduced-motion','reduced-transparency']};
+document.documentElement.dataset.axCore='v2';
+/* Icon contract: decorative inline SVG hidden from AT unless labelled. */
+document.querySelectorAll('svg').forEach(s=>{s.dataset.axIcon='v2';
+ if(!s.getAttribute('aria-label')&&!s.querySelector('title')){s.setAttribute('aria-hidden','true');s.setAttribute('focusable','false')}});
+/* BottomSheet contract: expanded/controls, Escape, focus trap + return. */
+const sheet=document.querySelector('.menu-sheet,#menuSheet,[data-menu-sheet]');
+const menuBtn=document.querySelector('#menuBtn,[data-menu-btn],.menu-btn,button[aria-label*="menu" i]');
+if(sheet&&menuBtn){if(!sheet.id)sheet.id='axMenuSheet';
+ menuBtn.setAttribute('aria-controls',sheet.id);menuBtn.setAttribute('aria-haspopup','dialog');
+ const isOpen=()=>sheet.classList.contains('open')||sheet.classList.contains('is-open')||sheet.dataset.open==='true'||sheet.open===true;
+ const sync=()=>menuBtn.setAttribute('aria-expanded',String(isOpen()));sync();
+ new MutationObserver(sync).observe(sheet,{attributes:true,attributeFilter:['class','style','data-open']});
+ menuBtn.addEventListener('click',()=>setTimeout(sync,0));
+ const close=()=>{const c=sheet.querySelector('.menu-close,#menuClose,[data-menu-close]');
+  if(c)c.click();else{sheet.classList.remove('open','is-open');sheet.dataset.open='false'}
+  setTimeout(()=>{sync();menuBtn.focus()},0)};
+ document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&isOpen()){e.preventDefault();close()}
+  if(e.key==='Tab'&&isOpen()){const f=[...sheet.querySelectorAll('a[href],button:not(:disabled),input,select,textarea,[tabindex]:not([tabindex="-1"])')].filter(el=>el.offsetParent!==null);
+   if(!f.length)return;const first=f[0],last=f[f.length-1];
+   if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+   else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});}
+/* Collapsible contract. */
+document.querySelectorAll('details').forEach(d=>{const s=d.querySelector('summary');if(!s)return;
+ const sync=()=>s.setAttribute('aria-expanded',String(d.open));sync();d.addEventListener('toggle',sync)});
+document.querySelectorAll('[data-faq-btn],.faq-q,.q[role="button"]').forEach(b=>{
+ if(!b.hasAttribute('aria-expanded'))b.setAttribute('aria-expanded','false');
+ b.addEventListener('click',()=>setTimeout(()=>b.setAttribute('aria-expanded',String(b.classList.contains('open')||b.getAttribute('aria-expanded')!=='true')),0))});
+/* Field/FieldStatus + loading contract. */
+document.querySelectorAll('form').forEach(form=>{
+ const fields=[...form.querySelectorAll('input,select,textarea')].filter(f=>f.type!=='hidden');
+ fields.forEach((f,i)=>{if(!f.id)f.id='axField'+Math.random().toString(36).slice(2,8);
+  if(!f.getAttribute('enterkeyhint'))f.setAttribute('enterkeyhint',f.type==='search'?'search':(i===fields.length-1?'send':'next'));
+  f.addEventListener('input',()=>{f.removeAttribute('aria-invalid');
+   const st=document.getElementById(f.id+'-status');if(st){st.dataset.state='';st.textContent=''}})});
+ const markInvalid=f=>{f.setAttribute('aria-invalid','true');
+   let st=document.getElementById(f.id+'-status');
+   if(!st){st=document.createElement('p');st.id=f.id+'-status';st.className='ax-field-status';st.setAttribute('role','alert');f.insertAdjacentElement('afterend',st)}
+   st.dataset.state='error';st.textContent=f.validationMessage||'Please check this field.';
+   const ids=new Set((f.getAttribute('aria-describedby')||'').split(/\s+/).filter(Boolean));ids.add(st.id);
+   f.setAttribute('aria-describedby',[...ids].join(' '))};
+ fields.forEach(f=>f.addEventListener('invalid',()=>markInvalid(f)));
+ form.addEventListener('submit',e=>{
+  const bad=fields.filter(f=>!f.checkValidity());
+  if(bad.length){e.preventDefault();e.stopImmediatePropagation();
+   bad.forEach(markInvalid);
+   bad[0].focus();return}
+  form.setAttribute('aria-busy','true');
+  const submit=form.querySelector('[type="submit"],button:not([type])');
+  if(submit){submit.setAttribute('aria-busy','true');
+   setTimeout(()=>{form.removeAttribute('aria-busy');submit.removeAttribute('aria-busy')},1200)}
+ },true)});
+})();
+</script>
 </body>
 </html>
