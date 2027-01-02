@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- HVAC V9 (1 Jan 2027, Wave 1): editorial hero masters full-bleed light/neon-dark responsive picture + 5 micro-animations, industry logos hero, review/social proof only, authority boxes content-fit, progress pill neutral, check50 editorial_hero. GIF loops pending drop. Zero client facts. -->
-<html data-transparent-animation="v1" data-minimalist-editorial="v3" data-frankie-hero="exact-v1" data-instagram-paper-book="v1" data-tap-pill-glide="v1" data-confetti-form="v1" data-us-vs-them="v1" data-process-draw="v1" data-bento-cards="v1" data-count-up="v1" data-review-shuffle="v1" data-heading-reveal="v1" data-curtain-sections="v2" data-content-sections="v1" data-niche="hvac" data-progress-pill="neutral-v1" data-open-props="1.7.23" lang="en" data-theme="light" data-benchmark="hvac-v1" data-token-system="v2" data-palette="deep-navy-cream-amber" data-hvac-standard="air-art-v6" data-authority-evidence="v1" data-ax-core="v2">
+<html data-transparent-animation="v1" data-minimalist-editorial="v3" data-frankie-hero="exact-v1" data-instagram-paper-book="v1" data-tap-pill-glide="v1" data-confetti-form="v1" data-us-vs-them="v1" data-process-draw="v1" data-bento-cards="v1" data-count-up="v1" data-review-shuffle="v1" data-heading-reveal="v1" data-curtain-sections="v2" data-content-sections="v1" data-niche="hvac" data-progress-pill="neutral-v1" data-open-props="1.7.23" lang="en" data-theme="light" data-benchmark="hvac-v1" data-token-system="v2" data-palette="deep-navy-cream-amber" data-hvac-standard="air-art-v6" data-authority-evidence="v1" data-ax-core="v3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -705,7 +705,7 @@ html[data-transparent-animation="v1"] .hero .hero-neon-pulse{display:none;
 html[data-transparent-animation="v1"] .hero .fx-flow{inset:0;left:0;width:100%;height:100%;
  background:transparent;background-image:none}
 </style>
-<style data-ax-core="v2">
+<style data-ax-core="v3">
 :root{
 --ax-size-sm:36px;--ax-size-md:40px;--ax-size-lg:44px;
 --ax-r-inner:6px;--ax-r-element:12px;--ax-r-container:18px;--ax-r-page:42px;--ax-r-chat:28px;--ax-r-pill:999px;
@@ -758,6 +758,26 @@ svg[data-ax-icon]:not([width]){width:var(--ax-icon-size);height:var(--ax-icon-si
  :where(button,a,input,select,textarea,.card,.section-pill,.preview-pill,.menu-sheet,dialog){border:1px solid ButtonText;forced-color-adjust:auto}
  :where(button,a,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid Highlight;outline-offset:2px}
  svg[data-ax-icon]{forced-color-adjust:auto}
+}
+
+/* Astryx standards v3: targets, tabs, skip link, layout primitives used */
+.ax-stack,.ax-vstack{gap:var(--ax-gap,var(--ax-space-3))}
+.ax-hstack{gap:var(--ax-gap,var(--ax-space-2))}
+.ax-grid{gap:var(--ax-gap,var(--ax-space-3))}
+.ax-skip-link{position:fixed;left:12px;top:-64px;z-index:999;min-height:var(--ax-size-lg);display:inline-flex;align-items:center;padding:0 var(--ax-space-3);border-radius:var(--ax-r-pill);background:var(--ax-color-surface);color:var(--ax-color-text);transition:top var(--ax-motion-fast)}
+.ax-skip-link:focus-visible{top:12px}
+header .wordmark,.hero-auth a,.auth-grid a,.auth-evidence a,.auth-card a,.proof-grid a,.card>a,.slide-body>a[href]{min-height:var(--ax-size-lg);display:inline-flex;align-items:center}
+[role="tab"]{min-height:var(--ax-size-lg);cursor:pointer}
+body .proc-step,body button.proc-step{min-height:var(--ax-size-lg);height:auto}
+input[type="range"]{min-height:var(--ax-size-lg)}
+/* ScrollableArea: horizontal rails never trap vertical PPT swipe */
+.review-rail,.cs-rail,.gal-rail,[data-instagram-rail]{overflow-y:hidden}
+label:has(>input[type="checkbox"]),label:has(>input[type="radio"]){min-height:var(--ax-size-lg)}
+:where(label[role="tab"],.chip,.tile):focus-visible{outline:2px solid var(--ax-focus);outline-offset:2px}
+label:has(>input:focus-visible){outline:2px solid var(--ax-focus);outline-offset:2px}
+@media (forced-colors:active){
+ :where([aria-pressed="true"],[aria-selected="true"],[aria-current="step"]){outline:2px solid Highlight;outline-offset:1px}
+ .ax-skip-link{border:1px solid ButtonText}
 }
 </style>
 </head>
@@ -1793,19 +1813,21 @@ window.__igPaperBookState=()=>({
 })();
 </script>
 <!--instagram-paper-book-end-->
-<script type="application/json" data-ax-binding="v2">{"version":"v2","upstream":{"repo":"https://github.com/meta/astryx","pinned_head":"75a63c6edc1757c3f34428c8f86f71e6fb1503fb","pinned_date":"2027-01-02","fork_clone":"Samsydon/astryx@45274c7e9b99eb547509f2b781f4abf9bfb4cfd3 (read-only study)","catalogue":"lead-stack/astryx-catalogue.md","licence":"MIT","upgrade_law":"monthly upstream diff; astryx upgrade --from <old> --apply reviewed before pin moves; Beta drift owned here"},"core":"lead-stack/components/astryx-core-v2.html","core_sha256":"d37e536fe301d0c97034491189a2ee0dd3c126eca66f52c6a4aea043c50eac75","components":[{"astryx":"AppShell","selector":"body","status":"shipped","doc":"packages/core/src/AppShell/AppShell.doc.mjs","states":["default"]},{"astryx":"TopNav","selector":"header","status":"shipped","doc":"packages/core/src/TopNav/TopNav.doc.mjs","states":["default","focus-visible"]},{"astryx":"MobileNav","selector":".menu-sheet","status":"shipped","doc":"packages/core/src/MobileNav/MobileNav.doc.mjs","states":["default","focus-visible"]},{"astryx":"BottomSheet","selector":".menu-sheet","status":"shipped","doc":"packages/core/src/BottomSheet/BottomSheet.doc.mjs","states":["open","escape","focus-trap","focus-return"]},{"astryx":"Overlay","selector":".menu-sheet","status":"shipped","doc":"packages/core/src/Overlay/Overlay.doc.mjs","states":["default"]},{"astryx":"Dialog","selector":"dialog","status":"shipped","doc":"packages/core/src/Dialog/Dialog.doc.mjs","states":["open","escape","focus-visible"]},{"astryx":"Button","selector":".btn-cta","status":"shipped","doc":"packages/core/src/Button/Button.doc.mjs","states":["hover","focus-visible","active","disabled","loading"]},{"astryx":"IconButton","selector":"header button","status":"shipped","doc":"packages/core/src/IconButton/IconButton.doc.mjs","states":["hover","focus-visible","disabled"]},{"astryx":"Icon","selector":"svg","status":"shipped","doc":"packages/core/src/Icon/Icon.doc.mjs","states":["decorative-hidden","labelled","forced-colors"]},{"astryx":"Section","selector":"section","status":"shipped","doc":"packages/core/src/Section/Section.doc.mjs","states":["default"]},{"astryx":"Stack","selector":".slide-body","status":"shipped","doc":"packages/core/src/Stack/Stack.doc.mjs","states":["default"]},{"astryx":"Grid","selector":".grid","status":"shipped","doc":"packages/core/src/Grid/Grid.doc.mjs","states":["default"]},{"astryx":"Card","selector":".card","status":"shipped","doc":"packages/core/src/Card/Card.doc.mjs","states":["default","forced-colors","reduced-transparency"]},{"astryx":"ClickableCard","selector":".media-card","status":"shipped","doc":"packages/core/src/ClickableCard/ClickableCard.doc.mjs","states":["hover","focus-visible"]},{"astryx":"Badge","selector":".section-pill","status":"shipped","doc":"packages/core/src/Badge/Badge.doc.mjs","states":["default","forced-colors"]},{"astryx":"Banner","selector":".result","status":"shipped","doc":"packages/core/src/Banner/Banner.doc.mjs","states":["info","success","warning","error"]},{"astryx":"Field","selector":"form label","status":"shipped","doc":"packages/core/src/Field/Field.doc.mjs","states":["default","error"]},{"astryx":"TextInput","selector":"input[type='tel']","status":"shipped","doc":"packages/core/src/TextInput/TextInput.doc.mjs","states":["focus-visible","disabled","error"]},{"astryx":"TextArea","selector":"textarea","status":"shipped","doc":"packages/core/src/TextArea/TextArea.doc.mjs","states":["focus-visible","disabled","error"]},{"astryx":"Selector","selector":"select","status":"shipped","doc":"packages/core/src/Selector/Selector.doc.mjs","states":["focus-visible","disabled","error"]},{"astryx":"DateInput","selector":"input[type='date']","status":"shipped","doc":"packages/core/src/DateInput/DateInput.doc.mjs","states":["focus-visible","error"]},{"astryx":"CheckboxInput","selector":"input[type='checkbox']","status":"shipped","doc":"packages/core/src/CheckboxInput/CheckboxInput.doc.mjs","states":["focus-visible","disabled"]},{"astryx":"FieldStatus","selector":".ax-field-status","status":"shipped","doc":"packages/core/src/FieldStatus/FieldStatus.doc.mjs","states":["error","success"]},{"astryx":"EmptyState","selector":".ax-empty-state","status":"shipped","doc":"packages/core/src/EmptyState/EmptyState.doc.mjs","states":["empty"]},{"astryx":"VisuallyHidden","selector":".ax-visually-hidden","status":"shipped","doc":"packages/core/src/VisuallyHidden/VisuallyHidden.doc.mjs","states":["default"]},{"astryx":"Stepper","selector":".steps","status":"shipped","doc":"packages/core/src/Stepper/Stepper.doc.mjs","states":["default"]},{"astryx":"Collapsible","selector":"details","status":"shipped","doc":"packages/core/src/Collapsible/Collapsible.doc.mjs","states":["expanded","collapsed","focus-visible"]},{"astryx":"ProgressBar","selector":".section-pill","status":"shipped","doc":"packages/core/src/ProgressBar/ProgressBar.doc.mjs","states":["default"]},{"astryx":"Pagination","selector":".section-pill","status":"shipped","doc":"packages/core/src/Pagination/Pagination.doc.mjs","states":["default","focus-visible"]},{"astryx":"StatusDot","selector":".pill-dot","status":"shipped","doc":"packages/core/src/StatusDot/StatusDot.doc.mjs","states":["default"]},{"astryx":"Heading","selector":"h1","status":"shipped","doc":"packages/core/src/Heading/Heading.doc.mjs","states":["default"]},{"astryx":"Text","selector":"p","status":"shipped","doc":"packages/core/src/Text/Text.doc.mjs","states":["default"]},{"astryx":"Link","selector":"a[href]","status":"shipped","doc":"packages/core/src/Link/Link.doc.mjs","states":["hover","focus-visible"]},{"astryx":"List","selector":"ul","status":"shipped","doc":"packages/core/src/List/List.doc.mjs","states":["default"]},{"astryx":"MetadataList","selector":"footer","status":"shipped","doc":"packages/core/src/MetadataList/MetadataList.doc.mjs","states":["default"]},{"astryx":"Divider","selector":"footer","status":"shipped","doc":"packages/core/src/Divider/Divider.doc.mjs","states":["default"]},{"astryx":"AspectRatio","selector":".hero-media","status":"shipped","doc":"packages/core/src/AspectRatio/AspectRatio.doc.mjs","states":["default"]},{"astryx":"Thumbnail","selector":"img","status":"shipped","doc":"packages/core/src/Thumbnail/Thumbnail.doc.mjs","states":["default"]},{"astryx":"Blockquote","selector":".review","status":"shipped","doc":"packages/core/src/Blockquote/Blockquote.doc.mjs","states":["default"]},{"astryx":"Citation","selector":".cite","status":"shipped","doc":"packages/core/src/Citation/Citation.doc.mjs","states":["default"]},{"astryx":"ToggleButton","selector":"#themeBtn","status":"shipped","doc":"packages/core/src/ToggleButton/ToggleButton.doc.mjs","states":["pressed","focus-visible"]},{"astryx":"SegmentedControl","selector":".chips","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/SegmentedControl/SegmentedControl.doc.mjs","states":["selected","focus-visible","disabled"]},{"astryx":"TabList","selector":".tabs","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/TabList/TabList.doc.mjs","states":["selected","focus-visible"]},{"astryx":"Spinner","selector":"button","status":"shipped","doc":"packages/core/src/Spinner/Spinner.doc.mjs","states":["loading","reduced-motion"]},{"astryx":"Toast","selector":"dialog","status":"shipped","doc":"packages/core/src/Toast/Toast.doc.mjs","states":["info","success"]},{"astryx":"HStack","selector":".ax-hstack","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/HStack/HStack.doc.mjs","states":["available-in-core"]},{"astryx":"Center","selector":".ax-center","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/Center/Center.doc.mjs","states":["available-in-core"]},{"astryx":"SelectableCardGroup","selector":".chips","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/SelectableCardGroup/SelectableCardGroup.doc.mjs","states":["selected","focus-visible"]},{"astryx":"CodeDiff","selector":"","status":"not-placed","reason":"out: no code diffs on client sites","doc":"packages/core/src/CodeDiff/CodeDiff.doc.mjs","states":["out: no code diffs on client sites"]},{"astryx":"CommentPin","selector":"","status":"not-placed","reason":"out: lab component, no comments on client preview","doc":"packages/core/src/CommentPin/CommentPin.doc.mjs","states":["out: lab component, no comments on client preview"]},{"astryx":"ListInput","selector":"","status":"not-placed","reason":"out: ranked-tags capture covers list entry (P0-68)","doc":"packages/core/src/ListInput/ListInput.doc.mjs","states":["out: ranked-tags capture covers list entry (P0-68)"]},{"astryx":"TransferList","selector":"","status":"not-placed","reason":"out: no dual-list transfer on client sites","doc":"packages/core/src/TransferList/TransferList.doc.mjs","states":["out: no dual-list transfer on client sites"]},{"astryx":"Carousel","selector":"","status":"not-placed","reason":"out: R227 gallery is scroll strip, never carousel","doc":"packages/core/src/Carousel/Carousel.doc.mjs","states":["out: R227 gallery is scroll strip, never carousel"]},{"astryx":"Chat","selector":"","status":"not-placed","reason":"out: chatbot is paid add-on, never unpaid preview","doc":"packages/core/src/Chat/Chat.doc.mjs","states":["out: chatbot is paid add-on, never unpaid preview"]}]}</script>
-<div class="ax-visually-hidden" data-ax-visually-hidden aria-hidden="true"></div>
-<div class="ax-empty-state" data-ax-empty-state hidden aria-hidden="true"></div>
-<p class="ax-field-status" data-ax-field-status hidden aria-hidden="true"></p>
-<script data-ax-core="v2">
-(()=>{const manifestEl=document.querySelector('script[data-ax-binding="v2"]');
+<div class="ax-empty-state ax-center" data-ax-empty-state hidden><p>Nothing here yet.</p></div>
+<div class="ax-empty-state ax-center" data-ax-empty-state hidden><p>Nothing here yet.</p></div>
+<script type="application/json" data-ax-binding="v3">{"version":"v3","upstream":{"repo":"https://github.com/meta/astryx","pinned_head":"75a63c6edc1757c3f34428c8f86f71e6fb1503fb","pinned_date":"2027-01-02","fork_clone":"Samsydon/astryx@45274c7e9b99eb547509f2b781f4abf9bfb4cfd3 (read-only study)","catalogue":"lead-stack/astryx-catalogue.md","licence":"MIT","upgrade_law":"monthly upstream diff; astryx upgrade --from <old> --apply reviewed before pin moves; Beta drift owned here"},"core":"lead-stack/components/astryx-core-v3.html","core_sha256":"43ece68e38eb46e1d079852e4a02891152bcb9006c4f025b0b6f2d467f482a64","components":[{"astryx":"AppShell","selector":"body","status":"shipped","doc":"packages/core/src/AppShell/AppShell.doc.mjs","states":["default"]},{"astryx":"TopNav","selector":"header","status":"shipped","doc":"packages/core/src/TopNav/TopNav.doc.mjs","states":["default","focus-visible"]},{"astryx":"MobileNav","selector":".menu-sheet","status":"shipped","doc":"packages/core/src/MobileNav/MobileNav.doc.mjs","states":["default","focus-visible"]},{"astryx":"BottomSheet","selector":".menu-sheet","status":"shipped","doc":"packages/core/src/BottomSheet/BottomSheet.doc.mjs","states":["open","escape","focus-trap","focus-return"]},{"astryx":"Overlay","selector":".menu-sheet","status":"shipped","doc":"packages/core/src/Overlay/Overlay.doc.mjs","states":["default"]},{"astryx":"Dialog","selector":"dialog","status":"shipped","doc":"packages/core/src/Dialog/Dialog.doc.mjs","states":["open","escape","focus-visible"]},{"astryx":"Button","selector":".btn-cta","status":"shipped","doc":"packages/core/src/Button/Button.doc.mjs","states":["hover","focus-visible","active","disabled","loading"]},{"astryx":"IconButton","selector":"header button","status":"shipped","doc":"packages/core/src/IconButton/IconButton.doc.mjs","states":["hover","focus-visible","disabled"]},{"astryx":"Icon","selector":"svg","status":"shipped","doc":"packages/core/src/Icon/Icon.doc.mjs","states":["decorative-hidden","labelled","forced-colors"]},{"astryx":"Section","selector":".ax-section","status":"shipped","doc":"packages/core/src/Section/Section.doc.mjs","states":["default"]},{"astryx":"Stack","selector":".ax-vstack","status":"shipped","doc":"packages/core/src/Stack/Stack.doc.mjs","states":["default"]},{"astryx":"Grid","selector":".ax-grid","status":"shipped","doc":"packages/core/src/Grid/Grid.doc.mjs","states":["default"]},{"astryx":"Card","selector":".card","status":"shipped","doc":"packages/core/src/Card/Card.doc.mjs","states":["default","forced-colors","reduced-transparency"]},{"astryx":"ClickableCard","selector":".media-card","status":"shipped","doc":"packages/core/src/ClickableCard/ClickableCard.doc.mjs","states":["hover","focus-visible"]},{"astryx":"Badge","selector":".section-pill","status":"shipped","doc":"packages/core/src/Badge/Badge.doc.mjs","states":["default","forced-colors"]},{"astryx":"Banner","selector":".result","status":"shipped","doc":"packages/core/src/Banner/Banner.doc.mjs","states":["info","success","warning","error"]},{"astryx":"Field","selector":"form label","status":"shipped","doc":"packages/core/src/Field/Field.doc.mjs","states":["default","error"]},{"astryx":"TextInput","selector":"input[type='tel']","status":"shipped","doc":"packages/core/src/TextInput/TextInput.doc.mjs","states":["focus-visible","disabled","error"]},{"astryx":"TextArea","selector":"textarea","status":"shipped","doc":"packages/core/src/TextArea/TextArea.doc.mjs","states":["focus-visible","disabled","error"]},{"astryx":"Selector","selector":"select","status":"shipped","doc":"packages/core/src/Selector/Selector.doc.mjs","states":["focus-visible","disabled","error"]},{"astryx":"DateInput","selector":"input[type='date']","status":"shipped","doc":"packages/core/src/DateInput/DateInput.doc.mjs","states":["focus-visible","error"]},{"astryx":"CheckboxInput","selector":"input[type='checkbox']","status":"shipped","doc":"packages/core/src/CheckboxInput/CheckboxInput.doc.mjs","states":["focus-visible","disabled"]},{"astryx":"FieldStatus","selector":".ax-field-status","status":"shipped","doc":"packages/core/src/FieldStatus/FieldStatus.doc.mjs","states":["error","success"]},{"astryx":"EmptyState","selector":".ax-empty-state","status":"shipped","doc":"packages/core/src/EmptyState/EmptyState.doc.mjs","states":["empty"]},{"astryx":"VisuallyHidden","selector":".ax-visually-hidden","status":"shipped","doc":"packages/core/src/VisuallyHidden/VisuallyHidden.doc.mjs","states":["default"]},{"astryx":"Stepper","selector":".steps","status":"shipped","doc":"packages/core/src/Stepper/Stepper.doc.mjs","states":["current","default"]},{"astryx":"Collapsible","selector":"details","status":"shipped","doc":"packages/core/src/Collapsible/Collapsible.doc.mjs","states":["expanded","collapsed","focus-visible"]},{"astryx":"ProgressBar","selector":".section-pill","status":"shipped","doc":"packages/core/src/ProgressBar/ProgressBar.doc.mjs","states":["valuenow","label"]},{"astryx":"Pagination","selector":".section-pill","status":"shipped","doc":"packages/core/src/Pagination/Pagination.doc.mjs","states":["current","label","focus-visible"]},{"astryx":"StatusDot","selector":".pill-dot","status":"shipped","doc":"packages/core/src/StatusDot/StatusDot.doc.mjs","states":["default"]},{"astryx":"Heading","selector":"h1","status":"shipped","doc":"packages/core/src/Heading/Heading.doc.mjs","states":["default"]},{"astryx":"Text","selector":"p","status":"shipped","doc":"packages/core/src/Text/Text.doc.mjs","states":["default"]},{"astryx":"Link","selector":"a[href]","status":"shipped","doc":"packages/core/src/Link/Link.doc.mjs","states":["hover","focus-visible"]},{"astryx":"List","selector":"ul","status":"shipped","doc":"packages/core/src/List/List.doc.mjs","states":["default"]},{"astryx":"MetadataList","selector":"footer","status":"shipped","doc":"packages/core/src/MetadataList/MetadataList.doc.mjs","states":["default"]},{"astryx":"Divider","selector":"footer","status":"shipped","doc":"packages/core/src/Divider/Divider.doc.mjs","states":["default"]},{"astryx":"AspectRatio","selector":".hero-media","status":"shipped","doc":"packages/core/src/AspectRatio/AspectRatio.doc.mjs","states":["default"]},{"astryx":"Thumbnail","selector":"img","status":"shipped","doc":"packages/core/src/Thumbnail/Thumbnail.doc.mjs","states":["default"]},{"astryx":"Blockquote","selector":".review","status":"shipped","doc":"packages/core/src/Blockquote/Blockquote.doc.mjs","states":["default"]},{"astryx":"Citation","selector":".cite","status":"shipped","doc":"packages/core/src/Citation/Citation.doc.mjs","states":["default"]},{"astryx":"ToggleButton","selector":"#themeBtn","status":"shipped","doc":"packages/core/src/ToggleButton/ToggleButton.doc.mjs","states":["pressed-sync","focus-visible"]},{"astryx":"SegmentedControl","selector":".chips","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/SegmentedControl/SegmentedControl.doc.mjs","states":["selected","pressed-sync","focus-visible","disabled"]},{"astryx":"Spinner","selector":"button","status":"shipped","doc":"packages/core/src/Spinner/Spinner.doc.mjs","states":["loading","reduced-motion"]},{"astryx":"Toast","selector":".result","status":"shipped","doc":"packages/core/src/Toast/Toast.doc.mjs","states":["live-status","info","success"]},{"astryx":"HStack","selector":".ax-hstack","status":"shipped","doc":"packages/core/src/HStack/HStack.doc.mjs","states":["available-in-core"]},{"astryx":"Center","selector":".ax-center","status":"shipped","doc":"packages/core/src/Center/Center.doc.mjs","states":["available-in-core"]},{"astryx":"SelectableCardGroup","selector":".chips","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/SelectableCardGroup/SelectableCardGroup.doc.mjs","states":["selected","focus-visible"]},{"astryx":"TabList","selector":".tab-row","status":"shipped","doc":"packages/core/src/TabList/TabList.doc.mjs","states":["selected","arrow-keys","home-end","focus-visible"]},{"astryx":"Slider","selector":"input[type='range']","status":"shipped","doc":"packages/core/src/Slider/Slider.doc.mjs","states":["valuetext","focus-visible","disabled"]},{"astryx":"RadioList","selector":".chip","status":"shipped","doc":"packages/core/src/RadioList/RadioList.doc.mjs","states":["selected","focus-visible"]},{"astryx":"CheckboxList","selector":"input[type='checkbox']","status":"shipped","doc":"packages/core/src/CheckboxList/CheckboxList.doc.mjs","states":["checked","focus-visible","disabled"]},{"astryx":"Avatar","selector":"[data-portrait]","status":"shipped","doc":"packages/core/src/Avatar/Avatar.doc.mjs","states":["default"]},{"astryx":"Table","selector":"table","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/Table/Table.doc.mjs","states":["header-scope"]},{"astryx":"Switch","selector":"[role='switch']","status":"not-placed","reason":"no matching surface in this build; canonical core carries the contract for first use","doc":"packages/core/src/Switch/Switch.doc.mjs","states":["checked","focus-visible"]},{"astryx":"CodeDiff","selector":"","status":"not-placed","reason":"out: no code diffs on client sites","doc":"packages/core/src/CodeDiff/CodeDiff.doc.mjs","states":["out: no code diffs on client sites"]},{"astryx":"CommentPin","selector":"","status":"not-placed","reason":"out: lab component, no comments on client preview","doc":"packages/core/src/CommentPin/CommentPin.doc.mjs","states":["out: lab component, no comments on client preview"]},{"astryx":"ListInput","selector":"","status":"not-placed","reason":"out: ranked-tags capture covers list entry (P0-68)","doc":"packages/core/src/ListInput/ListInput.doc.mjs","states":["out: ranked-tags capture covers list entry (P0-68)"]},{"astryx":"TransferList","selector":"","status":"not-placed","reason":"out: no dual-list transfer on client sites","doc":"packages/core/src/TransferList/TransferList.doc.mjs","states":["out: no dual-list transfer on client sites"]},{"astryx":"Carousel","selector":"","status":"not-placed","reason":"out: R227 gallery is scroll strip, never carousel","doc":"packages/core/src/Carousel/Carousel.doc.mjs","states":["out: R227 gallery is scroll strip, never carousel"]},{"astryx":"Chat","selector":"","status":"not-placed","reason":"out: chatbot is paid add-on, never unpaid preview","doc":"packages/core/src/Chat/Chat.doc.mjs","states":["out: chatbot is paid add-on, never unpaid preview"]}]}</script>
+<div class="ax-visually-hidden" data-ax-visually-hidden></div>
+<div class="ax-empty-state ax-center" data-ax-empty-state hidden><p>Nothing here yet.</p></div>
+<p class="ax-field-status" data-ax-field-status role="status" hidden></p>
+<script data-ax-core="v3">
+(()=>{const manifestEl=document.querySelector('script[data-ax-binding="v3"]');
 let manifest={components:[]};try{manifest=JSON.parse(manifestEl?.textContent||'{}')}catch(e){}
 const registry={};(manifest.components||[]).forEach(c=>{registry[c.astryx]=c});
-window.axComponent={version:'v2',registry,get:n=>registry[n]||null,
+window.axComponent={version:'v3',registry,get:n=>registry[n]||null,
  states:['default','hover','focus-visible','active','disabled','loading','error','empty','forced-colors','reduced-motion','reduced-transparency']};
-document.documentElement.dataset.axCore='v2';
+document.documentElement.dataset.axCore='v3';
 /* Icon contract: decorative inline SVG hidden from AT unless labelled. */
-document.querySelectorAll('svg').forEach(s=>{s.dataset.axIcon='v2';
+document.querySelectorAll('svg').forEach(s=>{s.dataset.axIcon='v3';
  if(!s.getAttribute('aria-label')&&!s.querySelector('title')){s.setAttribute('aria-hidden','true');s.setAttribute('focusable','false')}});
 /* BottomSheet contract: expanded/controls, Escape, focus trap + return. */
 const sheet=document.querySelector('.menu-sheet,#menuSheet,[data-menu-sheet]');
@@ -1855,6 +1877,113 @@ document.querySelectorAll('form').forEach(form=>{
   if(submit){submit.setAttribute('aria-busy','true');
    setTimeout(()=>{form.removeAttribute('aria-busy');submit.removeAttribute('aria-busy')},1200)}
  },true)});
+
+/* Astryx standards v3 contracts (tabs/segmented/slider/progress/stepper/
+   live/skip/nav/button/field/layout/dots/table). One root, every template. */
+const axQ=(s,r=document)=>[...r.querySelectorAll(s)];
+/* Layout primitives actually applied, computed gap preserved (no visual drift). */
+const axLayout=(sel,cls)=>axQ(sel).forEach(el=>{const cs=getComputedStyle(el);
+ const g=cs.rowGap&&cs.rowGap!=='normal'?cs.rowGap:(cs.columnGap&&cs.columnGap!=='normal'?cs.columnGap:null);
+ if(g)el.style.setProperty('--ax-gap',g);el.classList.add(cls)});
+axLayout('.slide-body','ax-vstack');axLayout('section.ppt-slide,section.slide','ax-section');
+axLayout('.grid,.bento,.auth-grid,.svc-grid,.proof-grid','ax-grid');
+axLayout('.hero-ctas,.dock,.tab-row,.tab-labels','ax-hstack');
+/* Skip link + landmarks. */
+const main=document.querySelector('main')||document.querySelector('section');
+if(main){if(!main.id)main.id='axMain';main.setAttribute('tabindex','-1');
+ const skip=document.createElement('a');skip.className='ax-skip-link';skip.href='#'+main.id;
+ skip.textContent='Skip to content';document.body.prepend(skip)}
+axQ('nav').forEach(n=>{if(!n.getAttribute('aria-label')){
+ n.setAttribute('aria-label',n.classList.contains('dock')?'Booking':
+  n.classList.contains('menu-sheet')?'Menu':'Primary')}});
+/* Button type + field name/inputmode. */
+axQ('button:not([type])').forEach(b=>b.type='button');
+axQ('input,select,textarea').forEach(f=>{if(!f.name&&f.id)f.name=f.id;
+ if(!f.inputMode){const m={tel:'tel',email:'email',number:'decimal',search:'search',url:'url'}[f.type];
+  if(m)f.inputMode=m}});
+/* Human radiogroup labels (code names qAge/fileMatter are not labels). */
+axQ('[role="radiogroup"]').forEach(g=>{const lab=g.getAttribute('aria-label')||'';
+ if(/^[a-z]+[A-Z]/.test(lab)||/^[a-z]+$/.test(lab)){
+  const field=g.closest('.field,fieldset,section');
+  const t=field?.querySelector(':scope>label,legend,h3')?.textContent?.trim();
+  if(t)g.setAttribute('aria-label',t.replace(/\s+/g,' ').slice(0,60))}});
+/* TabList: radio+label CSS tabs become a real tab pattern. */
+axQ('[role="tablist"]').forEach((list,li)=>{
+ const tabs=axQ(':scope>label,:scope>button,:scope>[role="tab"]',list);
+ if(!tabs.length)return;
+ const box=list.closest('.css-tabs,.tabs,.tx-tabs')||list.parentElement;
+ const panels=box?axQ('.tab-panels>div,:scope>.panel,:scope>.util-panel,:scope>[class*="panel-"]',box):[];
+ const radioOf=t=>t.querySelector('input[type="radio"]')||
+  (t.htmlFor?document.getElementById(t.htmlFor):null);
+ tabs.forEach((t,i)=>{t.setAttribute('role','tab');
+  if(!t.id)t.id='axTab'+li+'-'+i;
+  const panel=panels[i];
+  if(panel){if(!panel.id)panel.id='axPanel'+li+'-'+i;
+   panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',t.id);
+   if(!panel.hasAttribute('tabindex'))panel.tabIndex=0;
+   t.setAttribute('aria-controls',panel.id)}
+  const r=radioOf(t);if(r){r.tabIndex=-1;r.setAttribute('aria-hidden','true')}});
+ const sync=()=>tabs.forEach(t=>{const r=radioOf(t);
+  const sel=r?r.checked:t.classList.contains('active');
+  t.setAttribute('aria-selected',String(!!sel));t.tabIndex=sel?0:-1});
+ sync();tabs.forEach(t=>{const r=radioOf(t);if(r)r.addEventListener('change',sync);
+  t.addEventListener('click',()=>setTimeout(sync,0))});
+ list.addEventListener('keydown',e=>{
+  const i=tabs.indexOf(document.activeElement);if(i<0)return;
+  let j=null;if(e.key==='ArrowRight'||e.key==='ArrowDown')j=(i+1)%tabs.length;
+  else if(e.key==='ArrowLeft'||e.key==='ArrowUp')j=(i-1+tabs.length)%tabs.length;
+  else if(e.key==='Home')j=0;else if(e.key==='End')j=tabs.length-1;
+  else if(e.key==='Enter'||e.key===' '){e.preventDefault();tabs[i].click();return}
+  if(j!==null){e.preventDefault();tabs[j].focus();tabs[j].click()}})});
+/* Segmented / ToggleButton pressed sync. */
+const axPressed=b=>b.setAttribute('aria-pressed',
+ String(b.classList.contains('active')||b.classList.contains('on')||b.classList.contains('selected')));
+axQ('button.chip,button.tile,.chips button,.tiles button,.segmented button,button.plan-addon,button[data-chip]')
+ .forEach(b=>{axPressed(b);b.addEventListener('click',()=>setTimeout(()=>axPressed(b),0));
+  new MutationObserver(()=>axPressed(b)).observe(b,{attributes:true,attributeFilter:['class']})});
+const themeBtn=document.querySelector('#themeBtn,[data-theme-btn]');
+if(themeBtn){const syncT=()=>themeBtn.setAttribute('aria-pressed',
+  String(document.documentElement.dataset.theme==='dark'));syncT();
+ themeBtn.addEventListener('click',()=>setTimeout(syncT,0));
+ new MutationObserver(syncT).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']})}
+/* Slider valuetext. */
+axQ('input[type="range"]').forEach(s=>{
+ const unit=/before|after|comparison/i.test(s.getAttribute('aria-label')||'')?'%':'';
+ const sync=()=>s.setAttribute('aria-valuetext',s.value+unit+' of '+s.max+(unit?'%':''));sync();
+ s.addEventListener('input',sync);s.addEventListener('change',sync)});
+/* ProgressBar: section pill + process/book progress. */
+const axProgress=(el,label,read)=>{if(!el)return;
+ el.setAttribute('role','progressbar');el.setAttribute('aria-label',label);
+ el.setAttribute('aria-valuemin','0');el.setAttribute('aria-valuemax','100');
+ const sync=()=>{const v=read();if(v!==null&&isFinite(v))
+  el.setAttribute('aria-valuenow',String(Math.max(0,Math.min(100,Math.round(v)))))};
+ sync();new MutationObserver(sync).observe(el,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['style','class']})};
+axProgress(document.querySelector('.section-pill'),'Section progress',()=>{
+ const m=(document.querySelector('.section-pill')?.textContent||'').match(/(\d+(?:\.\d+)?)\s*%/);
+ return m?parseFloat(m[1]):0});
+axQ('.proc-progress,.book-progress').forEach(el=>axProgress(el,'Process progress',()=>{
+ const bar=el.firstElementChild;if(!bar)return 0;
+ const w=el.getBoundingClientRect().width;if(!w)return 0;
+ return bar.getBoundingClientRect().width/w*100}));
+/* Stepper current. */
+axQ('.process-strip,.proc-steps,.ax-steps').forEach(strip=>{
+ const steps=axQ('.proc-step,.step,li',strip);if(!steps.length)return;
+ const cur=steps.find(s=>s.classList.contains('active')||s.classList.contains('on'))||steps[0];
+ steps.forEach(s=>s.removeAttribute('aria-current'));cur.setAttribute('aria-current','step')});
+if(!document.querySelector('[aria-current="step"]')){
+ const first=document.querySelector('.proc-step');if(first)first.setAttribute('aria-current','step')}
+/* Live results + toast. */
+axQ('.result,[id$="Result"],[id$="Out"],#toolResult,.hl-read,.toast,[data-toast]').forEach(el=>{
+ if(!el.getAttribute('aria-live'))el.setAttribute('aria-live','polite');
+ if(!el.getAttribute('role'))el.setAttribute('role','status');
+ el.setAttribute('aria-atomic','true')});
+/* Pagination dots + table header scope. */
+axQ('.gal-dots button,#galDots button,.dots button,[data-dot]').forEach((d,i)=>{
+ if(!d.getAttribute('aria-label'))d.setAttribute('aria-label','Go to item '+(i+1));
+ const sync=()=>{if(d.classList.contains('active')||d.classList.contains('on'))
+   d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')};
+ sync();new MutationObserver(sync).observe(d,{attributes:true,attributeFilter:['class']})});
+axQ('table th').forEach(th=>{if(!th.scope)th.scope=th.parentElement?.parentElement?.tagName==='THEAD'?'col':'row'});
 })();
 </script>
 </body>
