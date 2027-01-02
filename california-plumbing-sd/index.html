@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- PLUMBING STANDARD v12 (1 Jan 2027): animated hero GIF loop light/neon-dark mobile full-bleed video over static masters, sharp static >=768, industry logos hero, review/social proof only, authority boxes content-fit, button visibility check44. Zero client facts. -->
-<html data-sink-video="v1" data-transparent-animation="v1" data-minimalist-editorial="v3" data-frankie-hero="exact-v1" data-palette="brand-custom" data-instagram-paper-book="v1" data-tap-pill-glide="v1" data-confetti-form="v1" data-us-vs-them="v1" data-process-draw="v1" data-bento-cards="v1" data-count-up="v1" data-review-shuffle="v1" data-heading-reveal="v1" data-curtain-sections="v2" data-progress-pill="neutral-v1" data-open-props="1.7.23" lang="en" data-theme="light" data-benchmark="plumbing-v1" data-niche="plumbing" data-plumbing-standard="archetype-d-v12" data-authority-evidence="v1">
+<html data-authority-clean-zone="v1" data-sink-video="v1" data-transparent-animation="v1" data-minimalist-editorial="v3" data-frankie-hero="exact-v1" data-palette="brand-custom" data-instagram-paper-book="v1" data-tap-pill-glide="v1" data-confetti-form="v1" data-us-vs-them="v1" data-process-draw="v1" data-bento-cards="v1" data-count-up="v1" data-review-shuffle="v1" data-heading-reveal="v1" data-curtain-sections="v2" data-progress-pill="neutral-v1" data-open-props="1.7.23" lang="en" data-theme="light" data-benchmark="plumbing-v1" data-niche="plumbing" data-plumbing-standard="archetype-d-v12" data-authority-evidence="v1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -876,6 +876,30 @@ html[data-sink-video="v1"][data-theme="dark"] .hero video.hero-anim-light{displa
 html[data-sink-video="v1"][data-theme="dark"] .hero video.hero-anim-dark{display:block}
 @media(min-width:768px){html[data-sink-video="v1"] .hero video.hero-anim{object-position:50% 58%}}
 @media(prefers-reduced-motion:reduce){html[data-sink-video="v1"] .hero video.hero-anim{animation:none}}
+</style>
+<style data-authority-clean-zone="v1">
+/* Authority logos + text on the clean tiled area below sink/pipe,
+   above bottom badges. Direct on picture, no plate/scrim/fade. */
+html[data-authority-clean-zone="v1"] .hero .hero-copy{position:relative}
+html[data-authority-clean-zone="v1"] .hero .hero-auth{position:absolute;z-index:3;
+ left:20px;right:20px;bottom:calc(66px + env(safe-area-inset-bottom));
+ display:grid;grid-template-columns:repeat(3,minmax(0,auto)) minmax(0,1fr);justify-content:start;align-items:center;column-gap:15px;row-gap:8px;
+ margin:0;background:transparent;background-image:none;box-shadow:none}
+html[data-authority-clean-zone="v1"] .hero .hero-auth>a{flex:0 1 auto;min-width:0}
+html[data-authority-clean-zone="v1"] .hero .hero-auth img{max-width:100%}
+html[data-authority-clean-zone="v1"] .hero .hero-auth .stat{grid-column:1/-1}
+@media(min-width:768px){
+ html[data-authority-clean-zone="v1"] .hero .hero-auth{left:40px;right:auto;
+  width:min(480px,calc(100% - 80px));bottom:calc(66px + env(safe-area-inset-bottom))}
+ html[data-authority-clean-zone="v1"] .hero .hero-copy{padding-bottom:176px}}
+@media(max-width:767px) and (max-height:780px){
+ html[data-authority-clean-zone="v1"] .hero .hero-auth{bottom:calc(60px + env(safe-area-inset-bottom));row-gap:6px}
+ html[data-authority-clean-zone="v1"] .hero .hero-auth img{height:auto;max-height:26px}
+ html[data-authority-clean-zone="v1"] .hero .hero-auth .stat{font-size:13px;line-height:1.35}}
+@media(min-width:768px) and (max-aspect-ratio:1/1){
+ html[data-authority-clean-zone="v1"] .hero video.hero-anim{object-position:50% 38%}
+ html[data-authority-clean-zone="v1"] .hero .hero-auth{width:min(400px,calc(100% - 80px));
+  bottom:calc(118px + env(safe-area-inset-bottom))}}
 </style>
 </head>
 <body data-cur="1" class="astryx-scope" data-pair="neutral" data-token-system="open-props-numbered-v1">
