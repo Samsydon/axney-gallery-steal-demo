@@ -917,11 +917,11 @@ function go(i){cur=Math.max(0,Math.min(slides.length-1,i));document.body.dataset
 addEventListener('resize',()=>go(cur));addEventListener('orientationchange',()=>go(cur));
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href').slice(1);const i=slides.findIndex(s=>s.id===id);if(i>=0&&mobile()){e.preventDefault();go(i)}document.getElementById('menu').classList.remove('open')}));
 let ty=null;addEventListener('touchstart',e=>ty=e.touches[0].clientY,{passive:true});
-addEventListener('touchend',e=>{if(ty===null||!mobile())return;const dy=ty-e.changedTouches[0].clientY;ty=null;
+['touchend','touchcancel'].forEach(ev=>addEventListener(ev,e=>{if(ty===null||!mobile())return;const dy=ty-e.changedTouches[0].clientY;ty=null;
  if(Math.abs(dy)<56)return;const body=slides[cur].querySelector('.slide-body');
  if(body){const atTop=body.scrollTop<=28,atEnd=body.scrollTop+body.clientHeight>=body.scrollHeight-28;
   if(dy>0&&!atEnd)return;if(dy<0&&!atTop)return;}
- go(cur+(dy>0?1:-1))},{passive:true});
+ go(cur+(dy>0?1:-1))},{passive:true}));
 addEventListener('keydown',e=>{if(!mobile())return;if(e.key==='ArrowDown'||e.key==='PageDown'){e.preventDefault();go(cur+1)}if(e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault();go(cur-1)}});
 document.getElementById('backTop').onclick=()=>mobile()?go(0):scrollTo({top:0,behavior:'smooth'});
 document.getElementById('menuBtn').onclick=()=>document.getElementById('menu').classList.add('open');
